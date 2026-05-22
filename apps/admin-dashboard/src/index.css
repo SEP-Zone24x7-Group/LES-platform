@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* LES Brand Colors */
+    --color-brand-primary: #1E40AF;
+    --color-brand-light: #EFF6FF;
+    --color-brand-mid: #3B82F6;
+
+    /* LES Surface Colors */
+    --color-surface-page: #F1F5F9;
+    --color-surface-card: #FFFFFF;
+    --color-surface-sidebar: #1E293B;
+
+    /* Gray/Slate scale for sidebar */
+    --color-sidebar-text: #CBD5E1;
+    --color-sidebar-active: #FFFFFF;
+    --color-sidebar-active-bg: #334155;
+
+    /* Borders */
+    --color-border-default: #CBD5E1;
+    --color-border-strong: #94A3B8;
+
+    /* Shadcn Overrides for LES */
+    --color-background: var(--color-surface-page);
+    --color-foreground: #0F172A; /* Slate 900 */
+    --color-card: var(--color-surface-card);
+    --color-card-foreground: #0F172A;
+    --color-primary: var(--color-brand-primary);
+    --color-primary-foreground: #FFFFFF;
+    --color-border: var(--color-border-default);
+    --color-input: var(--color-border-default);
+    --color-ring: var(--color-brand-mid);
+
+    /* Status Colors */
+    --color-status-active-bg: #F0FDF4;
+    --color-status-active-text: #166534;
+    --color-status-trial-bg: #EFF6FF;
+    --color-status-trial-text: #1D4ED8;
+    --color-status-grace-bg: #FFFBEB;
+    --color-status-grace-text: #92400E;
+    --color-status-pending-bg: #FEF3C7;
+    --color-status-pending-text: #92400E;
+    --color-status-expired-bg: #FEF2F2;
+    --color-status-expired-text: #991B1B;
+    --color-status-suspended-bg: #FEF2F2;
+    --color-status-suspended-text: #991B1B;
+    --color-status-cancelled-bg: #F8FAFC;
+    --color-status-cancelled-text: #475569;
+    --color-status-overdue-bg: #FFF1F2;
+    --color-status-overdue-text: #881337;
+
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+}
+
+:root {
+    --background: #F1F5F9;
+    --foreground: #0F172A;
+    --card: #FFFFFF;
+    --card-foreground: #0F172A;
+    --popover: #FFFFFF;
+    --popover-foreground: #0F172A;
+    --primary: #1E40AF;
+    --primary-foreground: #FFFFFF;
+    --secondary: #F1F5F9;
+    --secondary-foreground: #0F172A;
+    --muted: #F1F5F9;
+    --muted-foreground: #64748B;
+    --accent: #F1F5F9;
+    --accent-foreground: #0F172A;
+    --destructive: #DC2626;
+    --destructive-foreground: #FFFFFF;
+    --border: #CBD5E1;
+    --input: #CBD5E1;
+    --ring: #3B82F6;
+    --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: color-mix(in srgb, var(--ring) 50%, transparent);
+    }
+  body {
+    @apply bg-surface-page text-foreground antialiased;
+    font-size: 14px;
+    }
+  html {
+    @apply font-sans;
+    }
+  h1 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-primary text-white hover:bg-brand-primary/90 transition-colors px-4 py-2 rounded-md font-medium text-sm;
+  }
+  .status-badge {
+    @apply px-2.5 py-0.5 rounded-full text-xs font-medium inline-flex items-center;
+  }
+}

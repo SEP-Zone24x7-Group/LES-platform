@@ -1,0 +1,6 @@
+{
+  "name": "LES Internal Admin Dashboard",
+  "description": "Internal administrative interface for the Centralized SaaS Licensing & Entitlement Server (LES), featuring role-based access for Super Admins, Billing, Product, and Support teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
