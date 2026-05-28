@@ -1,0 +1,10 @@
+{
+  "name": "les-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "gradlew build -x test || ./gradlew build -x test",
+    "test": "gradlew test || ./gradlew test",
+    "dev": "gradlew bootRun || ./gradlew bootRun"
+  }
+}

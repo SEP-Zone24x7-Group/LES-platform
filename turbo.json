@@ -3,7 +3,11 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": ["dist/**"]
+      "outputs": ["dist/**", "build/classes/**", "build/libs/**"]
+    },
+    "test": {
+      "dependsOn": ["^test"],
+      "outputs": ["build/reports/**"]
     },
     "dev": {
       "persistent": true,
